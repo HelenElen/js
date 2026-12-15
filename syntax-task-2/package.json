@@ -1,0 +1,16 @@
+{
+  "name": "js-base-syntax-task-2",
+  "version": "1.0.0",
+  "main": "calculator.js",
+  "scripts": {
+    "test": "jest ./calculator.test"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/core": "^7.28.3",
+    "@babel/preset-env": "^7.28.3",
+    "babel-jest": "^30.1.2",
+    "jest": "^30.5.2"
+  }
+}
